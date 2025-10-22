@@ -1,0 +1,11 @@
+@import "tailwindcss";
+
+#Products div,
+#Carts div {
+    @apply bg-amber-50 rounded-2xl p-10 text-2xl w-50 h-50;
+}
+
+#Products div #name,
+#Carts div #name {
+    @apply font-bold text-3xl;
+}
