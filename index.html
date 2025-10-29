@@ -2,30 +2,292 @@
 <html lang="en" id="html">
 
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DOM BASICS</title>
-    <link rel="stylesheet" href="./output.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cart System</title>
+  <link rel="stylesheet" href="./output.css" />
 </head>
 
-<body>
-    <h1 class="font-bold text-3xl text-center p-6">Cart System</h1>
+<body class="bg-gray-50 font-sans">
+  <h1 class="font-bold text-4xl text-center py-8 text-gray-800">
+    🛒 Cart System
+  </h1>
 
-    <div class="grid grid-cols-2">
-        <div>
-            <h1 class="text-center font-bold mb-5">Products</h1>
-            <div id="Products" class="grid grid-cols-3 gap-3">
-            </div>
+  <div class="grid grid-cols-3 gap-6 px-10" id="mainContainer">
+    <!-- Products -->
+    <div class="col-span-2">
+      <h2 class="text-center text-2xl font-bold mb-5 text-gray-700">
+        Products
+      </h2>
+      <div id="Products" class="grid grid-cols-3 gap-5 overflow-y-auto max-h-[80vh] p-2"
+        style="scroll-behavior: smooth;">
+        <div
+          class="bg-white shadow rounded-xl p-4 hover:shadow-lg transition cursor-pointer border flex flex-col items-center text-center">
+          <img
+            src="https://smmarkets.ph/media/catalog/product/h/t/httpsshop.smmarkets.phpubmediawysiwygro_photos11052010146941-1.png?optimize=low&amp;bg-color=255,255,255&amp;fit=bounds&amp;height=&amp;width="
+            alt="Nabisco Chips Ahoy Chewy | 13oz" class="w-28 h-28 object-contain mb-3">
+          <p class="font-bold text-gray-800 text-sm line-clamp-2 mb-2">Nabisco Chips Ahoy Chewy | 13oz</p>
+          <p class="text-blue-600 font-semibold text-lg mb-3">₱324.50</p>
+          <button class="bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-lg text-sm font-medium">Add to
+            Cart</button>
         </div>
-
-        <div>
-            <h1 class="text-center font-bold mb-5">Carts</h1>
-            <div id="Carts" class="grid grid-cols-3 gap-3">
-            </div>
+        <div
+          class="bg-white shadow rounded-xl p-4 hover:shadow-lg transition cursor-pointer border flex flex-col items-center text-center">
+          <img
+            src="https://smmarkets.ph/media/catalog/product/1/0/10219805_ricoa_flat_tops_100pcs.png?optimize=low&amp;bg-color=255,255,255&amp;fit=bounds&amp;height=&amp;width="
+            alt="Ricoa Flat Tops | 100pcs" class="w-28 h-28 object-contain mb-3">
+          <p class="font-bold text-gray-800 text-sm line-clamp-2 mb-2">Ricoa Flat Tops | 100pcs</p>
+          <p class="text-blue-600 font-semibold text-lg mb-3">₱194.50</p>
+          <button class="bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-lg text-sm font-medium">Add to
+            Cart</button>
         </div>
+        <div
+          class="bg-white shadow rounded-xl p-4 hover:shadow-lg transition cursor-pointer border flex flex-col items-center text-center">
+          <img
+            src="https://smmarkets.ph/media/catalog/product/o/i/oishi_bread_pan_buttered_toast_flavor_42g.png?optimize=low&amp;bg-color=255,255,255&amp;fit=bounds&amp;height=&amp;width="
+            alt="Oishi Bread Pan Buttered Toast Flavor | 42g" class="w-28 h-28 object-contain mb-3">
+          <p class="font-bold text-gray-800 text-sm line-clamp-2 mb-2">Oishi Bread Pan Buttered Toast Flavor | 42g</p>
+          <p class="text-blue-600 font-semibold text-lg mb-3">₱13.95</p>
+          <button class="bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-lg text-sm font-medium">Add to
+            Cart</button>
+        </div>
+        <div
+          class="bg-white shadow rounded-xl p-4 hover:shadow-lg transition cursor-pointer border flex flex-col items-center text-center">
+          <img
+            src="https://smmarkets.ph/media/catalog/product/h/t/httpsshop.smmarkets.phpubmediawysiwygro_photos11102020098411_dewbwrry_blueberrie_n_cream_10_s_33g.png?optimize=low&amp;bg-color=255,255,255&amp;fit=bounds&amp;height=&amp;width="
+            alt="Dewberry Blueberrie 'N Cream | 33g 10pcs" class="w-28 h-28 object-contain mb-3">
+          <p class="font-bold text-gray-800 text-sm line-clamp-2 mb-2">Dewberry Blueberrie 'N Cream | 33g 10pcs</p>
+          <p class="text-blue-600 font-semibold text-lg mb-3">₱85.00</p>
+          <button class="bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-lg text-sm font-medium">Add to
+            Cart</button>
+        </div>
+        <div
+          class="bg-white shadow rounded-xl p-4 hover:shadow-lg transition cursor-pointer border flex flex-col items-center text-center">
+          <img
+            src="https://smmarkets.ph/media/catalog/product/h/t/httpsshop.smmarkets.phpubmediawysiwygro_photos1105202020046001-1.png?optimize=low&amp;bg-color=255,255,255&amp;fit=bounds&amp;height=&amp;width="
+            alt="Rebisco Sandwich Cracker Strawberry | 10pcs" class="w-28 h-28 object-contain mb-3">
+          <p class="font-bold text-gray-800 text-sm line-clamp-2 mb-2">Rebisco Sandwich Cracker Strawberry | 10pcs</p>
+          <p class="text-blue-600 font-semibold text-lg mb-3">₱69.95</p>
+          <button class="bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-lg text-sm font-medium">Add to
+            Cart</button>
+        </div>
+        <div
+          class="bg-white shadow rounded-xl p-4 hover:shadow-lg transition cursor-pointer border flex flex-col items-center text-center">
+          <img
+            src="https://smmarkets.ph/media/catalog/product/n/a/nabisco_chips_ahoy_chunky_11_75oz_20235067.png?optimize=low&amp;bg-color=255,255,255&amp;fit=bounds&amp;height=&amp;width="
+            alt="Nabisco Chips Ahoy Chunky | 11.75oz" class="w-28 h-28 object-contain mb-3">
+          <p class="font-bold text-gray-800 text-sm line-clamp-2 mb-2">Nabisco Chips Ahoy Chunky | 11.75oz</p>
+          <p class="text-blue-600 font-semibold text-lg mb-3">₱324.50</p>
+          <button class="bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-lg text-sm font-medium">Add to
+            Cart</button>
+        </div>
+        <div
+          class="bg-white shadow rounded-xl p-4 hover:shadow-lg transition cursor-pointer border flex flex-col items-center text-center">
+          <img
+            src="https://smmarkets.ph/media/catalog/product/1/0/10009088_regent_cheese_ring_60g_1.png?optimize=low&amp;bg-color=255,255,255&amp;fit=bounds&amp;height=&amp;width="
+            alt="Regent Cheese Ring | 60g" class="w-28 h-28 object-contain mb-3">
+          <p class="font-bold text-gray-800 text-sm line-clamp-2 mb-2">Regent Cheese Ring | 60g</p>
+          <p class="text-blue-600 font-semibold text-lg mb-3">₱18.50</p>
+          <button class="bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-lg text-sm font-medium">Add to
+            Cart</button>
+        </div>
+        <div
+          class="bg-white shadow rounded-xl p-4 hover:shadow-lg transition cursor-pointer border flex flex-col items-center text-center">
+          <img
+            src="https://smmarkets.ph/media/catalog/product/h/t/httpsshop.smmarkets.phmediawysiwygproducts20233324-goldilocks_pinipig_polvoron_300g_12s.png?optimize=low&amp;bg-color=255,255,255&amp;fit=bounds&amp;height=&amp;width="
+            alt="Goldilocks Polvoron Pinipig | 300g 12pcs" class="w-28 h-28 object-contain mb-3">
+          <p class="font-bold text-gray-800 text-sm line-clamp-2 mb-2">Goldilocks Polvoron Pinipig | 300g 12pcs</p>
+          <p class="text-blue-600 font-semibold text-lg mb-3">₱199.50</p>
+          <button class="bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-lg text-sm font-medium">Add to
+            Cart</button>
+        </div>
+        <div
+          class="bg-white shadow rounded-xl p-4 hover:shadow-lg transition cursor-pointer border flex flex-col items-center text-center">
+          <img
+            src="https://smmarkets.ph/media/catalog/product/2/0/20232697_oreo_chocolate_27.6g_x_9_pcs_copy_.png?optimize=low&amp;bg-color=255,255,255&amp;fit=bounds&amp;height=&amp;width="
+            alt="Oreo Chocolate | 29.4g 9pcs" class="w-28 h-28 object-contain mb-3">
+          <p class="font-bold text-gray-800 text-sm line-clamp-2 mb-2">Oreo Chocolate | 29.4g 9pcs</p>
+          <p class="text-blue-600 font-semibold text-lg mb-3">₱77.95</p>
+          <button class="bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-lg text-sm font-medium">Add to
+            Cart</button>
+        </div>
+        <div
+          class="bg-white shadow rounded-xl p-4 hover:shadow-lg transition cursor-pointer border flex flex-col items-center text-center">
+          <img
+            src="https://smmarkets.ph/media/catalog/product/2/0/20578405_milo_champbites.png?optimize=low&amp;bg-color=255,255,255&amp;fit=bounds&amp;height=&amp;width="
+            alt="Milo Champ Bites | 15g" class="w-28 h-28 object-contain mb-3">
+          <p class="font-bold text-gray-800 text-sm line-clamp-2 mb-2">Milo Champ Bites | 15g</p>
+          <p class="text-blue-600 font-semibold text-lg mb-3">₱8.95</p>
+          <button class="bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-lg text-sm font-medium">Add to
+            Cart</button>
+        </div>
+        <div
+          class="bg-white shadow rounded-xl p-4 hover:shadow-lg transition cursor-pointer border flex flex-col items-center text-center">
+          <img
+            src="https://smmarkets.ph/media/catalog/product/h/t/httpsshop.smmarkets.phmediawysiwygproducts20099537_-_super_stix_jr_milk_335.png?optimize=low&amp;bg-color=255,255,255&amp;fit=bounds&amp;height=&amp;width="
+            alt="Super Stix Jr Milk | 330g" class="w-28 h-28 object-contain mb-3">
+          <p class="font-bold text-gray-800 text-sm line-clamp-2 mb-2">Super Stix Jr Milk | 330g</p>
+          <p class="text-blue-600 font-semibold text-lg mb-3">₱85.00</p>
+          <button class="bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-lg text-sm font-medium">Add to
+            Cart</button>
+        </div>
+        <div
+          class="bg-white shadow rounded-xl p-4 hover:shadow-lg transition cursor-pointer border flex flex-col items-center text-center">
+          <img
+            src="https://smmarkets.ph/media/catalog/product/2/0/2048948_columbia_champi__chocofilled_chewy_50s.png?optimize=low&amp;bg-color=255,255,255&amp;fit=bounds&amp;height=&amp;width="
+            alt="Columbia Champi Chocofilled Chewy | 50pcs" class="w-28 h-28 object-contain mb-3">
+          <p class="font-bold text-gray-800 text-sm line-clamp-2 mb-2">Columbia Champi Chocofilled Chewy | 50pcs</p>
+          <p class="text-blue-600 font-semibold text-lg mb-3">₱43.50</p>
+          <button class="bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-lg text-sm font-medium">Add to
+            Cart</button>
+        </div>
+        <div
+          class="bg-white shadow rounded-xl p-4 hover:shadow-lg transition cursor-pointer border flex flex-col items-center text-center">
+          <img
+            src="https://smmarkets.ph/media/catalog/product/2/0/20559965-removebg-preview.png?optimize=low&amp;bg-color=255,255,255&amp;fit=bounds&amp;height=&amp;width="
+            alt="Konu Mini Krunch Rainbow Jar | 160g" class="w-28 h-28 object-contain mb-3">
+          <p class="font-bold text-gray-800 text-sm line-clamp-2 mb-2">Konu Mini Krunch Rainbow Jar | 160g</p>
+          <p class="text-blue-600 font-semibold text-lg mb-3">₱100.00</p>
+          <button class="bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-lg text-sm font-medium">Add to
+            Cart</button>
+        </div>
+        <div
+          class="bg-white shadow rounded-xl p-4 hover:shadow-lg transition cursor-pointer border flex flex-col items-center text-center">
+          <img
+            src="https://smmarkets.ph/media/catalog/product/2/0/20563373__copy_-removebg-preview.png?optimize=low&amp;bg-color=255,255,255&amp;fit=bounds&amp;height=&amp;width="
+            alt="Cravewell Apple and Straw Spheres | 20g" class="w-28 h-28 object-contain mb-3">
+          <p class="font-bold text-gray-800 text-sm line-clamp-2 mb-2">Cravewell Apple and Straw Spheres | 20g</p>
+          <p class="text-blue-600 font-semibold text-lg mb-3">₱134.50</p>
+          <button class="bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-lg text-sm font-medium">Add to
+            Cart</button>
+        </div>
+        <div
+          class="bg-white shadow rounded-xl p-4 hover:shadow-lg transition cursor-pointer border flex flex-col items-center text-center">
+          <img
+            src="https://smmarkets.ph/media/catalog/product/2/0/20558872.png?optimize=low&amp;bg-color=255,255,255&amp;fit=bounds&amp;height=&amp;width="
+            alt="Monde Genji Strawberry Pie | 10.5g 9pcs" class="w-28 h-28 object-contain mb-3">
+          <p class="font-bold text-gray-800 text-sm line-clamp-2 mb-2">Monde Genji Strawberry Pie | 10.5g 9pcs</p>
+          <p class="text-blue-600 font-semibold text-lg mb-3">₱99.50</p>
+          <button class="bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-lg text-sm font-medium">Add to
+            Cart</button>
+        </div>
+        <div
+          class="bg-white shadow rounded-xl p-4 hover:shadow-lg transition cursor-pointer border flex flex-col items-center text-center">
+          <img
+            src="https://smmarkets.ph/media/catalog/product/2/0/2020160_rebisco_bravo_biscuit_10pcs.png?optimize=low&amp;bg-color=255,255,255&amp;fit=bounds&amp;height=&amp;width="
+            alt="Rebisco Bravo Biscuit | 10pcs" class="w-28 h-28 object-contain mb-3">
+          <p class="font-bold text-gray-800 text-sm line-clamp-2 mb-2">Rebisco Bravo Biscuit | 10pcs</p>
+          <p class="text-blue-600 font-semibold text-lg mb-3">₱69.95</p>
+          <button class="bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-lg text-sm font-medium">Add to
+            Cart</button>
+        </div>
+        <div
+          class="bg-white shadow rounded-xl p-4 hover:shadow-lg transition cursor-pointer border flex flex-col items-center text-center">
+          <img
+            src="https://smmarkets.ph/media/catalog/product/h/t/httpsshop.smmarkets.phmediawysiwygproducts10223069_-_moniegold_tamarind_chewey_candy_150g.png?optimize=low&amp;bg-color=255,255,255&amp;fit=bounds&amp;height=&amp;width="
+            alt="Moniegold Tamarind Chewy Candy | 150g" class="w-28 h-28 object-contain mb-3">
+          <p class="font-bold text-gray-800 text-sm line-clamp-2 mb-2">Moniegold Tamarind Chewy Candy | 150g</p>
+          <p class="text-blue-600 font-semibold text-lg mb-3">₱82.50</p>
+          <button class="bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-lg text-sm font-medium">Add to
+            Cart</button>
+        </div>
+        <div
+          class="bg-white shadow rounded-xl p-4 hover:shadow-lg transition cursor-pointer border flex flex-col items-center text-center">
+          <img
+            src="https://smmarkets.ph/media/catalog/product/s/t/stips_salted_egg_fish_skin_spicy_150g.jpg?optimize=low&amp;bg-color=255,255,255&amp;fit=bounds&amp;height=&amp;width="
+            alt="Stips Salted Egg Fish Skin Spicy | 150g" class="w-28 h-28 object-contain mb-3">
+          <p class="font-bold text-gray-800 text-sm line-clamp-2 mb-2">Stips Salted Egg Fish Skin Spicy | 150g</p>
+          <p class="text-blue-600 font-semibold text-lg mb-3">₱356.50</p>
+          <button class="bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-lg text-sm font-medium">Add to
+            Cart</button>
+        </div>
+        <div
+          class="bg-white shadow rounded-xl p-4 hover:shadow-lg transition cursor-pointer border flex flex-col items-center text-center">
+          <img
+            src="https://smmarkets.ph/media/catalog/product/h/t/httpsshop.smmarkets.phmediawysiwygproducts10009301_-_stick_o_wafer_stick_choco_850g.png?optimize=low&amp;bg-color=255,255,255&amp;fit=bounds&amp;height=&amp;width="
+            alt="Stick-O Wafer Stick Choco | 850g" class="w-28 h-28 object-contain mb-3">
+          <p class="font-bold text-gray-800 text-sm line-clamp-2 mb-2">Stick-O Wafer Stick Choco | 850g</p>
+          <p class="text-blue-600 font-semibold text-lg mb-3">₱169.00</p>
+          <button class="bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-lg text-sm font-medium">Add to
+            Cart</button>
+        </div>
+        <div
+          class="bg-white shadow rounded-xl p-4 hover:shadow-lg transition cursor-pointer border flex flex-col items-center text-center">
+          <img
+            src="https://smmarkets.ph/media/catalog/product/2/0/20100590_halls_candy_mentholyptus_3.0g_50s.png?optimize=low&amp;bg-color=255,255,255&amp;fit=bounds&amp;height=&amp;width="
+            alt="Halls Candy Mentholyptus | 3g 50pcs" class="w-28 h-28 object-contain mb-3">
+          <p class="font-bold text-gray-800 text-sm line-clamp-2 mb-2">Halls Candy Mentholyptus | 3g 50pcs</p>
+          <p class="text-blue-600 font-semibold text-lg mb-3">₱49.50</p>
+          <button class="bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-lg text-sm font-medium">Add to
+            Cart</button>
+        </div>
+        <div
+          class="bg-white shadow rounded-xl p-4 hover:shadow-lg transition cursor-pointer border flex flex-col items-center text-center">
+          <img
+            src="https://smmarkets.ph/media/catalog/product/2/0/20355190_copy_.png?optimize=low&amp;bg-color=255,255,255&amp;fit=bounds&amp;height=&amp;width="
+            alt="Goldilocks Classic Polvoron | 600g 24pcs" class="w-28 h-28 object-contain mb-3">
+          <p class="font-bold text-gray-800 text-sm line-clamp-2 mb-2">Goldilocks Classic Polvoron | 600g 24pcs</p>
+          <p class="text-blue-600 font-semibold text-lg mb-3">₱374.50</p>
+          <button class="bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-lg text-sm font-medium">Add to
+            Cart</button>
+        </div>
+        <div
+          class="bg-white shadow rounded-xl p-4 hover:shadow-lg transition cursor-pointer border flex flex-col items-center text-center">
+          <img
+            src="https://smmarkets.ph/media/catalog/product/2/0/20529375_lemon_square_milkie_chocolate_biscuit_127g_10pcs.jpg?optimize=low&amp;bg-color=255,255,255&amp;fit=bounds&amp;height=&amp;width="
+            alt="Lemon Square Milkie Chocolate Biscuit | 127g 10pcs" class="w-28 h-28 object-contain mb-3">
+          <p class="font-bold text-gray-800 text-sm line-clamp-2 mb-2">Lemon Square Milkie Chocolate Biscuit | 127g
+            10pcs</p>
+          <p class="text-blue-600 font-semibold text-lg mb-3">₱67.50</p>
+          <button class="bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-lg text-sm font-medium">Add to
+            Cart</button>
+        </div>
+        <div
+          class="bg-white shadow rounded-xl p-4 hover:shadow-lg transition cursor-pointer border flex flex-col items-center text-center">
+          <img
+            src="https://smmarkets.ph/media/catalog/product/2/0/20568270-removebg-preview.png?optimize=low&amp;bg-color=255,255,255&amp;fit=bounds&amp;height=&amp;width="
+            alt="WL Tattoos Corn Chips Spicy Pizza | 58g" class="w-28 h-28 object-contain mb-3">
+          <p class="font-bold text-gray-800 text-sm line-clamp-2 mb-2">WL Tattoos Corn Chips Spicy Pizza | 58g</p>
+          <p class="text-blue-600 font-semibold text-lg mb-3">₱8.50</p>
+          <button class="bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-lg text-sm font-medium">Add to
+            Cart</button>
+        </div>
+        <div
+          class="bg-white shadow rounded-xl p-4 hover:shadow-lg transition cursor-pointer border flex flex-col items-center text-center">
+          <img
+            src="https://smmarkets.ph/media/catalog/product/h/t/httpsshop.smmarkets.phmediawysiwygproducts2020418001_-_presto_creams_choco_30gx10s.png?optimize=low&amp;bg-color=255,255,255&amp;fit=bounds&amp;height=&amp;width="
+            alt="Presto Creams Choco | 30g 10pcs" class="w-28 h-28 object-contain mb-3">
+          <p class="font-bold text-gray-800 text-sm line-clamp-2 mb-2">Presto Creams Choco | 30g 10pcs</p>
+          <p class="text-blue-600 font-semibold text-lg mb-3">₱68.50</p>
+          <button class="bg-green-500 hover:bg-green-600 text-white px-4 py-2 rounded-lg text-sm font-medium">Add to
+            Cart</button>
+        </div>
+      </div>
+      <div id="loader" class="text-center py-6 text-gray-500 hidden">
+        Loading more products...
+      </div>
     </div>
 
-    <script src="./script.js"></script>
+    <!-- Cart -->
+    <div class="border-l pl-5">
+      <h2 class="text-center text-2xl font-bold mb-5 text-gray-700">
+        My Cart
+      </h2>
+      <div id="Carts" class="flex flex-col gap-4 max-h-[70vh] overflow-y-auto p-2"></div>
+
+      <div class="mt-5 border-t pt-4 text-lg font-semibold flex justify-between">
+        <span>Total:</span>
+        <span id="totalPrice">₱0.00</span>
+      </div>
+
+      <button id="checkoutBtn"
+        class="w-full mt-5 bg-blue-600 hover:bg-blue-700 text-white py-3 rounded-xl text-lg font-semibold transition">
+        Checkout
+      </button>
+    </div>
+  </div>
+
+  <script src="./script.js"></script>
 </body>
 
 </html>
